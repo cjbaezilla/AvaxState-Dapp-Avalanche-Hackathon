@@ -1,0 +1,124 @@
+{
+  "common": {
+    "networkName": "AvaxState",
+    "copy": "Copy",
+    "tip": "💡 Tip: When you connect through this dApp, the network is added automatically!",
+    "logo": "AvaxState Logo",
+    "switchLanguage": "Switch language"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "toggle": "Toggle theme"
+  },
+  "home": {
+    "title": "AvaxState - Fractionalized Real Estate Investment",
+    "subtitle": "Social Platform for Decentralized Real Estate Investment",
+    "description": "Join a community of investors who invest in fractionalized properties and receive periodic income. AvaxState leverages eERC20 for private real-world asset tokenization, enabling people worldwide to invest together in real estate.",
+    "hero": "Invest in fractionalized properties and receive tokens representing your stake. Earn periodic passive income while building your real estate portfolio.",
+    "metaDescription": "AvaxState - Social platform for fractionalized real estate investment. Receive property tokens and periodic income with privacy guaranteed by eERC20.",
+    "metaKeywords": "defi, real estate, tokenization, property investment, blockchain, privacy, fractionalization, avaxstate, avalanche, eerc20, rwa, passive income"
+  },
+  "eerc20": {
+    "title": "Security and Privacy with eERC20",
+    "subtitle": "Private Tokenization of Real-World Assets",
+    "description": "AvaxState uses eERC20, a privacy-first token standard for real-world asset (RWA) tokenization. Your investments are protected with:",
+    "feature1Title": "Guaranteed Privacy",
+    "feature1Description": "Confidential transactions that protect your financial information",
+    "feature2Title": "Blockchain Security",
+    "feature2Description": "Immutability and auditable transparency in every transaction",
+    "feature3Title": "Regulatory Compliance",
+    "feature3Description": "Tokenization compatible with real-world asset regulations"
+  },
+  "wallet": {
+    "connect": "Connect Your Wallet",
+    "description": "Connect your wallet to start investing in fractionalized properties. This platform uses the Avalanche C-Chain Fuji network, a fast and reliable test network for asset tokenization."
+  },
+  "properties": {
+    "title": "Available Properties",
+    "subtitle": "Invest in verified properties and start receiving passive income",
+    "location": "Location",
+    "totalPrice": "Total Value",
+    "tokensAvailable": "Available Tokens",
+    "estimatedROI": "Estimated ROI",
+    "userShares": "Your Shares",
+    "investButton": "Invest",
+    "property1": {
+      "name": "Downtown Commercial Building",
+      "location": "Downtown Santiago, Chile",
+      "description": "Office building in premium commercial zone",
+      "totalPrice": 850000000,
+      "totalTokens": 8500,
+      "availableTokens": 4200,
+      "estimatedROI": 8.5,
+      "userShares": 150,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80"
+    },
+    "property2": {
+      "name": "Modern Residential Complex",
+      "location": "Providencia, Chile",
+      "description": "Luxury residential building with amenities",
+      "totalPrice": 1200000000,
+      "totalTokens": 12000,
+      "availableTokens": 7800,
+      "estimatedROI": 7.2,
+      "userShares": 0,
+      "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80"
+    },
+    "property3": {
+      "name": "Strategic Commercial Space",
+      "location": "Las Condes, Chile",
+      "description": "Mall store with high customer traffic",
+      "totalPrice": 450000000,
+      "totalTokens": 4500,
+      "availableTokens": 2100,
+      "estimatedROI": 9.8,
+      "userShares": 85,
+      "image": "https://images.unsplash.com/photo-1555636222-cae831e670b3?w=800&q=80"
+    }
+  },
+  "footer": {
+    "createdBy": "Created by",
+    "presentedAt": "Presented at",
+    "hackathonName": "Hackathon Web3 Chile"
+  },
+  "campaigns": {
+    "loading": "Loading campaigns...",
+    "error": "Error loading campaigns",
+    "errorDescription": "Please check your connection and that you're on the correct network",
+    "noCampaigns": "No active campaigns at this moment"
+  },
+  "propertyCard": {
+    "errors": {
+      "validAmount": "Enter a valid amount",
+      "insufficientBalance": "Insufficient balance",
+      "exceedsGoal": "Amount exceeds campaign goal",
+      "loadingCampaign": "Error loading campaign",
+      "registerKey": "Error registering public key",
+      "approveUSDC": "Error approving USDC",
+      "contribute": "Error contributing"
+    },
+    "states": {
+      "confirming": "Confirming...",
+      "registering": "Registering...",
+      "approving": "Approving...",
+      "contributing": "Contributing..."
+    },
+    "actions": {
+      "registerKey": "1. Register Public Key",
+      "approveUSDC": "2. Approve USDC",
+      "invest": "3. Invest",
+      "max": "MAX"
+    },
+    "messages": {
+      "connectWallet": "Connect your wallet to invest",
+      "approvingTokens": "Approving your USDC token spending...",
+      "contributionSuccess": "Contribution successful!",
+      "whyRegister": "Why is this necessary?",
+      "registerExplanation": "The public key allows encrypting your investments on the blockchain, ensuring that only you can access your stake information. This is a one-time step you only need to do once per wallet."
+    },
+    "placeholders": {
+      "amount": "USDC"
+    }
+  }
+}
